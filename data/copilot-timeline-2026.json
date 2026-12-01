@@ -1,15 +1,27 @@
 {
   "metadata": {
-    "scraped_at": "2026-11-30T09:22:54.299Z",
-    "total_entries": 367,
+    "scraped_at": "2026-12-01T16:58:34.990Z",
+    "total_entries": 368,
     "year_filter": 2026,
     "keyword_filter": "Copilot",
     "date_range": {
       "earliest": "2026-01-13",
-      "latest": "2026-11-25"
+      "latest": "2026-11-30"
     }
   },
   "entries": [
+    {
+      "date": "2026-11-30",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "source": "Month 11",
+      "year": 2026,
+      "preview": {
+        "excerpt": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new…",
+        "html": "<p>This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.</p><p>In Copilot for JetBrains, you can now create automated tasks and run them on a regular schedule.</p><p>You can set up Microsoft Foundry and Azure OpenAI models in Copilot agent and select a thinking effort. Custom agents now automatically use the first available model from their preferred list.</p>",
+        "hasContent": true
+      }
+    },
     {
       "date": "2026-11-25",
       "title": "Copilot code review billing will default to the organization",
